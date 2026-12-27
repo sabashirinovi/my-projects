@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the Dwello real estate website demo.">
+  <title>Dwello — Find Your Dream Home</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./main.js" defer></script>
+</head>
+<body>
+  <section class="hero" id="home">
+    <div class="hero-stage">
+      <img class="hero-image" src="./assets/imgHeroImage1.png" alt="Modern three-story luxury residence">
+      <img class="hero-decoration" src="./assets/imgVector1.svg" alt="">
+      <header class="container header">
+        <a href="#home" class="logo" aria-label="Dwello home">
+          <img src="./assets/imgLogo.svg" alt="Dwello">
+        </a>
+        <nav id="navigation" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a href="#service">Service</a>
+          <a href="#agents">Agents</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <button id="search-button" class="icon-button" aria-label="Search residences"><img src="./assets/imgSearch.svg" alt=""></button>
+          <button class="icon-button signup-button" aria-label="Account"><img src="./assets/imgUser.svg" alt=""></button>
+          <button class="btn signup-button header-signup">Sign up</button>
+          <button class="menu-button" id="menu-button" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+        </div>
+      </header>
+      <div class="container hero-content">
+        <h1><span>Find Your</span><br>Dream Home</h1>
+        <p>Explore our curated selection of exquisite properties meticulously tailored to your unique dream home vision</p>
+        <button class="btn signup-button hero-signup">Sign up</button>
+      </div>
+    </div>
+    <form class="property-search" id="property-search">
+      <label class="search-field">
+        <select id="location" aria-label="Location">
+          <option value="">Location</option>
+          <option value="San Francisco">San Francisco</option>
+          <option value="Beverly Hills">Beverly Hills</option>
+          <option value="Palo Alto">Palo Alto</option>
+        </select>
+        <img src="./assets/imgLocation.svg" alt="">
+      </label>
+      <label class="search-field">
+        <select id="type" aria-label="Property type">
+          <option value="">Type</option>
+          <option value="house">House</option>
+          <option value="villa">Villa</option>
+        </select>
+        <img src="./assets/imgHome.svg" alt="">
+      </label>
+      <label class="search-field">
+        <select id="price-range" aria-label="Price range">
+          <option value="">Price Range</option>
+          <option value="low">Under $1 million</option>
+          <option value="mid">$1M – $3M</option>
+          <option value="high">Over $3 million</option>
+        </select>
+        <img src="./assets/imgPrice.svg" alt="">
+      </label>
+      <button class="btn" type="submit">Sign up</button>
+    </form>
+  </section>
+
+  <main>
+    <!-- About -->
+    <section class="container about" id="about">
+      <div class="about-photo">
+        <img src="./assets/imgLuxuryAndRichHomeExteriorSideView1.png" alt="Luxury residence with garden and pool">
+      </div>
+      <div class="about-content">
+        <h2>We Help You To Find Your Dream Home</h2>
+        <p>From cozy cottages to luxurious estates, our dedicated team guides you through every step of the journey, ensuring your dream home becomes a reality</p>
+        <div class="stats">
+          <div><strong>8K+</strong><span>Houses Available</span></div>
+          <div><strong>6K+</strong><span>Houses Sold</span></div>
+          <div><strong>2K+</strong><span>Trusted Agents</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="container services" id="service">
+      <div class="section-heading">
+        <h2>Why Choose Us</h2>
+        <p>Elevating Your Home Buying Experience with Expertise, Integrity, and Unmatched Personalized Service</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-icon"><img src="./assets/imgVector.png" alt=""></div>
+          <h3>Expert Guidance</h3>
+          <p>Benefit from our team's seasoned expertise for a smooth buying experience</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon"><img class="service-crop" src="./assets/imgVector3.png" alt=""></div>
+          <h3>Personalized Service</h3>
+          <p>Our services adapt to your unique needs, making your journey stress-free</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon"><img class="document-icon" src="./assets/imgVector4.png" alt=""></div>
+          <h3>Transparent Process</h3>
+          <p>Stay informed with our clear and honest approach to buying your home</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon"><img class="handshake-icon" src="./assets/imgVector5.png" alt=""></div>
+          <h3>Exceptional Support</h3>
+          <p>Providing peace of mind with our responsive and attentive customer service</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Residences -->
+    <section class="container residences" id="residences">
+      <div class="section-heading"><h2>Our Popular Residences</h2></div>
+      <div class="property-grid">
+        <article class="property-card" data-location="San Francisco" data-type="house" data-price="2500000">
+          <div class="property-photo first-property"><img src="./assets/imgImage103.png" alt="Modern home in San Francisco"></div>
+          <div class="property-content">
+            <h3><img src="./assets/imgLocation1.png" alt="">San Francisco, California</h3>
+            <div class="property-features">
+              <span><img src="./assets/imgRooms.png" alt="">4 Rooms</span>
+              <span><img src="./assets/imgSize.png" alt="">3,500 sq ft</span>
+            </div>
+            <div class="property-bottom"><button class="btn property-signup">Sign up</button><strong>$2,500,000</strong></div>
+          </div>
+        </article>
+        <article class="property-card" data-location="Beverly Hills" data-type="house" data-price="850000">
+          <div class="property-photo second-property"><img src="./assets/imgImage2.png" alt="Modern home in Beverly Hills"></div>
+          <div class="property-content">
+            <h3><img src="./assets/imgLocation1.png" alt="">Beverly Hills, California</h3>
+            <div class="property-features">
+              <span><img src="./assets/imgRooms.png" alt="">3 Rooms</span>
+              <span><img src="./assets/imgSize.png" alt="">1,500 sq ft</span>
+            </div>
+            <div class="property-bottom"><button class="btn property-signup">Sign up</button><strong>$850,000</strong></div>
+          </div>
+        </article>
+        <article class="property-card" data-location="Palo Alto" data-type="villa" data-price="3700000">
+          <div class="property-photo third-property"><img src="./assets/imgImage212.png" alt="Luxury villa in Palo Alto"></div>
+          <div class="property-content">
+            <h3><img src="./assets/imgLocation1.png" alt="">Palo Alto, California</h3>
+            <div class="property-features">
+              <span><img src="./assets/imgRooms.png" alt="">6 Rooms</span>
+              <span><img src="./assets/imgSize.png" alt="">4,000 sq ft</span>
+            </div>
+            <div class="property-bottom"><button class="btn property-signup">Sign up</button><strong>$3,700,000</strong></div>
+          </div>
+        </article>
+      </div>
+      <p id="filter-message" role="status" hidden></p>
+      <button class="btn" id="reset-filter" hidden>Show all residences</button>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="agents">
+      <div class="container">
+        <div class="section-heading"><h2>What People Say<br>About Dwello</h2></div>
+        <div class="review-grid" id="review-grid">
+          <article class="review-card">
+            <div class="review-photo review-first"><img src="./assets/imgImage27.png" alt="Bright and comfortable living room"></div>
+            <div class="review-content">
+              <div class="review-person">
+                <img class="avatar" src="./assets/imgImage352.png" alt="Sarah Nguyen">
+                <div><h3>Sarah Nguyen</h3><span>San Francisco</span></div>
+                <div class="rating"><img src="./assets/imgStar1.svg" alt="Rating">5.0</div>
+              </div>
+              <p>Dwello truly cares about their clients. They listened to my needs and preferences and helped me find the perfect home in the Bay Area. Their professionalism and attention to detail are unmatched.</p>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="review-photo review-second"><img src="./assets/imgImage24.png" alt="Modern open-plan interior"></div>
+            <div class="review-content">
+              <div class="review-person">
+                <img class="avatar" src="./assets/imgImage391.png" alt="Michael Rodriguez">
+                <div><h3>Michael Rodriguez</h3><span>San Diego</span></div>
+                <div class="rating"><img src="./assets/imgStar1.svg" alt="Rating">4.5</div>
+              </div>
+              <p>I had a fantastic experience working with Dwello. Their expertise and personalized service exceeded my expectations. I found my dream home quickly and smoothly. Highly recommended!</p>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="review-photo review-third"><img src="./assets/imgImage28.png" alt="Spacious living room"></div>
+            <div class="review-content">
+              <div class="review-person">
+                <img class="avatar" src="./assets/imgImage311.png" alt="Emily Johnson">
+                <div><h3>Emily Johnson</h3><span>Los Angeles</span></div>
+                <div class="rating"><img src="./assets/imgStar1.svg" alt="Rating">5.0</div>
+              </div>
+              <p>Dwello made my dream of owning a home a reality! Their team provided exceptional support and guided me through every step of the process. I couldn't be happier with my new home!</p>
+            </div>
+          </article>
+        </div>
+        <div class="review-controls">
+          <button id="previous-review" aria-label="Previous review"><img src="./assets/imgGroup18.svg" alt=""></button>
+          <button id="next-review" aria-label="Next review"><img src="./assets/imgGroup19.svg" alt=""></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="container contact" id="contact">
+      <h2>Do You Have Any Questions?<br>Get Help From Us</h2>
+      <div class="contact-options">
+        <button id="support-button"><img src="./assets/imgIcons8VerifiedAccount961.png" alt="">Chat live with our support team</button>
+        <button id="faq-button"><img src="./assets/imgIcons8VerifiedAccount961.png" alt="">Browse our FAQ</button>
+      </div>
+      <form id="email-form" class="email-form">
+        <label class="email-field"><img src="./assets/imgVector6.png" alt=""><input type="email" placeholder="Enter your email address..." required aria-label="Email address"></label>
+        <button class="btn" type="submit">Submit</button>
+      </form>
+      <p id="email-message" role="status" hidden></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-description">
+        <a href="#home" class="logo"><img src="./assets/imgLogo.svg" alt="Dwello"></a>
+        <p>Bringing you closer to your dream home, one click at a time.</p>
+      </div>
+      <div class="footer-column"><h3>About</h3><a href="#about">Our Story</a><button data-info="Careers">Careers</button><a href="#agents">Our Team</a><button data-info="Resources">Resources</button></div>
+      <div class="footer-column"><h3>Support</h3><button data-faq>FAQ</button><a href="#contact">Contact Us</a><button data-support>Help Center</button><button data-info="Terms of Service">Terms of Service</button></div>
+      <div class="footer-column"><h3>Find Us</h3><button data-info="Events">Events</button><a href="#residences">Locations</a><a href="#contact">Newsletter</a></div>
+      <div class="footer-column social-column">
+        <h3>Our Social</h3>
+        <button data-info="Instagram"><img src="./assets/imgInstagram.svg" alt="">Instagram</button>
+        <button data-info="Facebook"><img src="./assets/imgFacebook.svg" alt="">Facebook</button>
+        <button data-info="Twitter (x)"><img src="./assets/imgTwitterx.svg" alt="">Twitter (x)</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dialogs for frontend demo interactions -->
+  <dialog id="signup-dialog">
+    <button class="close-dialog" aria-label="Close dialog">×</button>
+    <h2>Sign up</h2>
+    <p id="signup-description">Join Dwello and start exploring your dream home.</p>
+    <form id="signup-form">
+      <label>Your name<input type="text" required autocomplete="name"></label>
+      <label>Email address<input type="email" required autocomplete="email"></label>
+      <button class="btn" type="submit">Sign up</button>
+    </form>
+    <p class="demo-note">Frontend demo — no account is created.</p>
+  </dialog>
+  <dialog id="faq-dialog">
+    <button class="close-dialog" aria-label="Close dialog">×</button>
+    <h2>Frequently Asked Questions</h2>
+    <details><summary>How do I find a home?</summary><p>Choose a location, property type and price range to filter the sample residences.</p></details>
+    <details><summary>Are these live listings?</summary><p>No. This website is a demo based on a Figma design.</p></details>
+    <details><summary>Can I contact an agent?</summary><p>The contact and signup forms are demonstrations and do not send messages.</p></details>
+  </dialog>
+  <dialog id="support-dialog">
+    <button class="close-dialog" aria-label="Close dialog">×</button>
+    <h2>Support</h2>
+    <p>This is a demo support form.</p>
+    <form id="support-form"><label>Your message<textarea required rows="4"></textarea></label><button class="btn">Send message</button></form>
+  </dialog>
+  <dialog id="info-dialog">
+    <button class="close-dialog" aria-label="Close dialog">×</button><h2 id="info-title">Dwello</h2><p>This page is not part of the supplied landing-page design.</p>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
