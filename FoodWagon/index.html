@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodWagon | Food Delivery</title>
+  <link rel="icon" href="assets/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo"><img src="assets/logo.svg" alt=""><span><b>food</b>wagon</span></a>
+      <p class="delivery-address"><strong>Deliver to:</strong> <span class="gold">●</span> Current Location <strong>Mohammadpur Bus Stand, Dhaka</strong></p>
+      <div class="header-actions">
+        <a class="search-link" href="#categories">⌕ &nbsp; Search Food</a>
+        <a class="login" href="#contact">♟ &nbsp; Login</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1>Are you starving?</h1>
+          <p>Within a few clicks, find meals that are accessible near you</p>
+          <div class="address-card">
+            <input class="tab-radio" type="radio" name="delivery" id="delivery" checked>
+            <input class="tab-radio" type="radio" name="delivery" id="pickup">
+            <div class="address-tabs">
+              <label for="delivery">▣ &nbsp; Delivery</label>
+              <label for="pickup">▱ &nbsp; Pickup</label>
+            </div>
+            <div class="address-form">
+              <label class="address-input"><span class="pin">●</span><input type="text" placeholder="Enter Your Address" aria-label="Delivery address"></label>
+              <a href="#popular" class="button find-button">⌕ &nbsp; Find Food</a>
+            </div>
+          </div>
+        </div>
+        <img class="hero-image" src="assets/hero-header.png" alt="Bowl of noodles with vegetables and egg">
+      </div>
+    </section>
+
+    <!-- Discount cards -->
+    <section class="discounts container" aria-label="Today's discounts">
+      <div class="discount-grid">
+        <article class="discount-card">
+          <div class="discount-photo">
+            <img src="assets/discount-item-4.png" alt="Fresh food offer">
+            <div class="discount-badge"><strong>15</strong><span>%<small>Off</small></span></div>
+          </div>
+          <h3>Greys Vage</h3>
+          <span class="remaining">6 Days Remaining</span>
+        </article>
+        <article class="discount-card">
+          <div class="discount-photo">
+            <img src="assets/discount-item-2.png" alt="Fresh food offer">
+            <div class="discount-badge"><strong>10</strong><span>%<small>Off</small></span></div>
+          </div>
+          <h3>Greys Vage</h3>
+          <span class="remaining">6 Days Remaining</span>
+        </article>
+        <article class="discount-card">
+          <div class="discount-photo">
+            <img src="assets/discount-item-1.png" alt="Fresh food offer">
+            <div class="discount-badge"><strong>25</strong><span>%<small>Off</small></span></div>
+          </div>
+          <h3>Greys Vage</h3>
+          <span class="remaining">7 Days Remaining</span>
+        </article>
+        <article class="discount-card">
+          <div class="discount-photo">
+            <img src="assets/discount-item-3.png" alt="Fresh food offer">
+            <div class="discount-badge"><strong>20</strong><span>%<small>Off</small></span></div>
+          </div>
+          <h3>Greys Vage</h3>
+          <span class="remaining">8 Days Remaining</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="how-it-works">
+      <div class="container">
+        <h2 class="section-title orange">How does it work</h2>
+        <div class="steps-grid">
+          <article class="step"><img src="assets/location.png" alt="Select location"><h3>Select location</h3><p>Choose where you would like to receive your food.</p></article>
+          <article class="step"><img src="assets/order.png" alt="Choose order"><h3>Choose order</h3><p>Browse the menu to find your favorite meal.</p></article>
+          <article class="step"><img src="assets/pay.png" alt="Pay advanced"><h3>Pay advanced</h3><p>Choose a convenient payment method.</p></article>
+          <article class="step"><img src="assets/meals.png" alt="Enjoy meals"><h3>Enjoy meals</h3><p>Enjoy your favorite meals delivered to your door.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular items -->
+    <section class="popular container" id="popular">
+      <h2 class="section-title">Popular items</h2>
+      <div class="carousel">
+        <a class="arrow previous" href="#popular-first" aria-label="First popular item">‹</a>
+        <div class="popular-grid">
+          <article class="food-card" id="popular-first">
+             <img src="assets/cheese-burger.png" alt="Cheese Burger"><h3>Cheese Burger</h3><p class="place">● &nbsp;Burger Arena</p><p class="price">$3.88</p>
+             <a class="button order-button" href="#order">Order Now</a>
+          </article>
+          <article class="food-card" id="item-1">
+             <img src="assets/toffes-cake.png" alt="Toffe’s Cake"><h3>Toffe’s Cake</h3><p class="place">● &nbsp;Top Sticks</p><p class="price">$4.00</p>
+             <a class="button order-button" href="#order">Order Now</a>
+          </article>
+          <article class="food-card" id="item-2">
+             <img src="assets/dancake.png" alt="Dancake"><h3>Dancake</h3><p class="place">● &nbsp;Cake World</p><p class="price">$1.99</p>
+             <a class="button order-button" href="#order">Order Now</a>
+          </article>
+          <article class="food-card" id="item-3">
+             <img src="assets/crispy-sandwitch.png" alt="Crispy Sandwich"><h3>Crispy Sandwich</h3><p class="place">● &nbsp;Fastfood Dine</p><p class="price">$3.00</p>
+             <a class="button order-button" href="#order">Order Now</a>
+          </article>
+          <article class="food-card" id="popular-last">
+             <img src="assets/thai-soup.png" alt="Thai Soup"><h3>Thai Soup</h3><p class="place">● &nbsp;Foody Man</p><p class="price">$2.79</p>
+             <a class="button order-button" href="#order">Order Now</a>
+          </article>
+        </div>
+        <a class="arrow next" href="#popular-last" aria-label="Last popular item">›</a>
+      </div>
+    </section>
+
+    <!-- Featured restaurants -->
+    <section class="restaurants container" id="restaurants">
+      <h2 class="section-title">Featured Restaurants</h2>
+      <div class="restaurant-grid">
+        <article class="restaurant-card">
+          <div class="restaurant-photo">
+            <img src="assets/food-world.png" alt="Foodworld">
+            <div class="restaurant-tags"><span>◆ 20% off</span><span>◷ Fast</span></div>
+          </div>
+          <div class="restaurant-info"><img src="assets/food-world-logo.png" alt="Foodworld logo"><div><h3>Foodworld</h3><p class="rating">★ 46</p></div></div>
+          <span class="status closed">Opens tomorrow</span>
+        </article>
+        <article class="restaurant-card">
+          <div class="restaurant-photo">
+            <img src="assets/pizza-hub.png" alt="Pizzahub">
+            <div class="restaurant-tags"><span>◆ 15% off</span><span>◷ Fast</span></div>
+          </div>
+          <div class="restaurant-info"><img src="assets/pizzahub-logo.png" alt="Pizzahub logo"><div><h3>Pizzahub</h3><p class="rating">★ 40</p></div></div>
+          <span class="status closed">Opens tomorrow</span>
+        </article>
+        <article class="restaurant-card">
+          <div class="restaurant-photo">
+            <img src="assets/donuts-hut.png" alt="Donuts hut">
+            <div class="restaurant-tags"><span>◆ 10% off</span><span>◷ Fast</span></div>
+          </div>
+          <div class="restaurant-info"><img src="assets/donuts-hut-logo.png" alt="Donuts hut logo"><div><h3>Donuts hut</h3><p class="rating">★ 20</p></div></div>
+          <span class="status open">Open Now</span>
+        </article>
+        <article class="restaurant-card">
+          <div class="restaurant-photo">
+            <img src="assets/donuthut.png" alt="Donuts hut">
+            <div class="restaurant-tags"><span>◆ 15% off</span><span>◷ Fast</span></div>
+          </div>
+          <div class="restaurant-info"><img src="assets/donut-hut-logo.png" alt="Donuts hut logo"><div><h3>Donuts hut</h3><p class="rating">★ 50</p></div></div>
+          <span class="status open">Open Now</span>
+        </article>
+        <article class="restaurant-card">
+          <div class="restaurant-photo">
+            <img src="assets/ruby-tuesday.png" alt="Ruby Tuesday">
+            <div class="restaurant-tags"><span>◆ 10% off</span><span>◷ Fast</span></div>
+          </div>
+          <div class="restaurant-info"><img src="assets/ruby-tuesday-logo.png" alt="Ruby Tuesday logo"><div><h3>Ruby Tuesday</h3><p class="rating">★ 50</p></div></div>
+          <span class="status open">Open Now</span>
+        </article>
+        <article class="restaurant-card">
+          <div class="restaurant-photo">
+            <img src="assets/kuakata.png" alt="Kuakata Fried Chicken">
+            <div class="restaurant-tags"><span>◆ 10% off</span><span>◷ Fast</span></div>
+          </div>
+          <div class="restaurant-info"><img src="assets/kuakata-logo.png" alt="Kuakata Fried Chicken logo"><div><h3>Kuakata Fried Chicken</h3><p class="rating">★ 50</p></div></div>
+          <span class="status open">Open Now</span>
+        </article>
+        <article class="restaurant-card">
+          <div class="restaurant-photo">
+            <img src="assets/red-square.png" alt="Red Square">
+            <div class="restaurant-tags"><span>◆ 10% off</span><span>◷ Fast</span></div>
+          </div>
+          <div class="restaurant-info"><img src="assets/red-square-logo.png" alt="Red Square logo"><div><h3>Red Square</h3><p class="rating">★ 50</p></div></div>
+          <span class="status open">Open Now</span>
+        </article>
+        <article class="restaurant-card">
+          <div class="restaurant-photo">
+            <img src="assets/taco-bell.png" alt="Taco Bell">
+            <div class="restaurant-tags"><span>◆ 10% off</span><span>◷ Fast</span></div>
+          </div>
+          <div class="restaurant-info"><img src="assets/taco-bell-logo.png" alt="Taco Bell logo"><div><h3>Taco Bell</h3><p class="rating">★ 50</p></div></div>
+          <span class="status open">Open Now</span>
+        </article>
+      </div>
+      <div class="center"><a class="button gold-button" href="#categories">View All &nbsp; ›</a></div>
+    </section>
+
+    <!-- Search categories -->
+    <section class="categories" id="categories">
+      <div class="container">
+        <div class="category-heading"><h2>Search by Food</h2><div class="category-nav"><a href="#popular">View All &nbsp;›</a><a class="arrow" href="#category-first" aria-label="First category">‹</a><a class="arrow" href="#category-last" aria-label="Last category">›</a></div></div>
+        <div class="categories-grid">
+          <a href="#popular" class="category" id="category-first"><img src="assets/search-pizza.png" alt="Pizza"><h3>Pizza</h3></a>
+          <a href="#popular" class="category" id="category-1"><img src="assets/burger.png" alt="Burger"><h3>Burger</h3></a>
+          <a href="#popular" class="category" id="category-2"><img src="assets/noodles.png" alt="Noodles"><h3>Noodles</h3></a>
+          <a href="#popular" class="category" id="category-3"><img src="assets/sub-sandwich.png" alt="Sub-sandwich"><h3>Sub-sandwich</h3></a>
+          <a href="#popular" class="category" id="category-4"><img src="assets/chowmein.png" alt="Chowmein"><h3>Chowmein</h3></a>
+          <a href="#popular" class="category" id="category-last"><img src="assets/steak.png" alt="Steak"><h3>Steak</h3></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits and app download -->
+    <section class="app-section" id="app">
+      <div class="container">
+        <div class="benefit-card">
+          <div><img src="assets/discounts.png" alt=""><h3>Daily<br>Discounts</h3></div>
+          <div><img src="assets/live-tracking.png" alt=""><h3>Live<br>Tracking</h3></div>
+          <div><img src="assets/quick-delivery.png" alt=""><h3>Quick<br>Delivery</h3></div>
+        </div>
+        <div class="app-content">
+          <img class="phone-image" src="assets/phone-cta-one.png" alt="FoodWagon mobile app preview">
+          <div class="app-text">
+            <h2>Install the app</h2>
+            <p>Enjoy exclusive offers and order your favorite dishes with the FoodWagon app.</p>
+            <div class="store-links"><img src="assets/google-play.svg" alt="Google Play"><img src="assets/app-store.svg" alt="App Store"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured deals -->
+    <section class="deals container">
+      <article class="deal-card ">
+        <div class="deal-copy"><h2>Best deals <span>Crispy Sandwiches</span></h2><p>Enjoy delicious sandwiches made with fresh ingredients.</p><a class="button gold-button" href="#order">Proceed to Order &nbsp; ›</a></div>
+        <img src="assets/crispy-sandwiches.png" alt="Crispy Sandwiches" class="deal-image">
+      </article>
+      <article class="deal-card reverse">
+        <div class="deal-copy"><h2>Celebrate parties with <span>Fried Chicken</span></h2><p>Make every celebration special with a generous serving of crispy chicken.</p><a class="button gold-button" href="#order">Proceed to Order &nbsp; ›</a></div>
+        <img src="assets/fried-chicken.png" alt="Fried Chicken" class="deal-image">
+      </article>
+      <article class="deal-card ">
+        <div class="deal-copy"><h2>Wanna eat hot &amp; spicy <span>Pizza?</span></h2><p>Enjoy a freshly baked pizza with your favorite toppings.</p><a class="button gold-button" href="#order">Proceed to Order &nbsp; ›</a></div>
+        <img src="assets/pizza.png" alt="Pizza?" class="deal-image">
+      </article>
+    </section>
+
+    <!-- Final order call to action -->
+    <section class="final-cta" id="order">
+      <h2>Are you ready to order with<br>the best deals?</h2>
+      <a href="#home" class="button">Proceed to order &nbsp; ›</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <h3>Our top cities</h3>
+      <div class="cities">
+<ul><li>San Francisco</li><li>Miami</li><li>San Diego</li><li>East Bay</li><li>Long Beach</li></ul>
+<ul><li>Los Angeles</li><li>Washington DC</li><li>Seattle</li><li>Portland</li><li>Nashville</li></ul>
+<ul><li>New York City</li><li>Orange County</li><li>Atlanta</li><li>Charlotte</li><li>Denver</li></ul>
+<ul><li>Chicago</li><li>Phoenix</li><li>Las Vegas</li><li>Sacramento</li><li>Oklahoma City</li></ul>
+<ul><li>Columbus</li><li>New Mexico</li><li>Albuquerque</li><li>Austin</li><li>Houston</li></ul>
+      </div>
+      <div class="footer-main">
+        <div class="footer-links">
+          <div><h3>Company</h3><ul><li><a href="#home">About us</a></li><li>Team</li><li>Careers</li><li>Blog</li></ul></div>
+          <div><h3>Contact</h3><ul><li>Help &amp; Support</li><li>Partner with us</li><li>Ride with us</li></ul></div>
+          <div><h3>Legal</h3><ul><li>Terms &amp; Conditions</li><li>Refund Policy</li><li>Privacy Policy</li><li>Cookie Policy</li></ul></div>
+        </div>
+        <div class="newsletter"><h3>Follow us</h3><div class="socials" aria-label="Social media">◎ &nbsp; f &nbsp; 𝕏</div><p>Receive exclusive offers in your inbox</p><div class="newsletter-input"><input type="email" placeholder="Enter your email" aria-label="Email address"><button type="button" class="button gold-button">Subscribe</button></div></div>
+      </div>
+      <div class="footer-bottom"><p>All rights reserved · FoodWagon</p><p>Design by <a href="https://themewagon.com/">ThemeWagon</a> · HTML/CSS study project</p></div>
+    </div>
+  </footer>
+</body>
+</html>
