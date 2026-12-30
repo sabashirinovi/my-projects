@@ -1,17 +1,89 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SHOP.CO | Cart</title>
-<link rel="stylesheet" href="style.css">
-<script src="main.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOP.CO | Cart</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="products.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="cart.js" defer></script>
 </head>
-<body data-page="cart">
-<header id="header"></header>
-<main id="main"></main>
-<footer id="footer"></footer>
-<div id="toast" role="status" aria-live="polite"></div>
-<dialog id="modal"></dialog>
+<body>
+<header>
+  <div class="promo" id="promo">
+    <p>Sign up and get 20% off to your first order. <button class="link-button" data-demo="Sign-up is a demo feature.">Sign Up Now</button></p>
+    <button id="close-promo" aria-label="Close promotion">×</button>
+  </div>
+  <div class="container navigation">
+    <button class="mobile-menu icon-button" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><img class="icon" src="images/menu.svg" alt=""></button>
+    <a class="logo" href="index.html">SHOP.CO</a>
+    <nav id="nav-links">
+      <a href="category.html">Shop⌄</a>
+      <a href="category.html?sale=1">On Sale</a>
+      <a href="index.html#new-arrivals">New Arrivals</a>
+      <a href="index.html#brands">Brands</a>
+    </nav>
+    <form class="search" id="search" action="category.html">
+      <button class="icon-button" type="submit" aria-label="Search"><img class="icon" src="images/search.svg" alt=""></button>
+      <input type="search" name="q" placeholder="Search for products..." aria-label="Search products">
+    </form>
+    <div class="nav-icons">
+      <button class="mobile-search icon-button" id="search-toggle" aria-label="Open search"><img class="icon" src="images/search.svg" alt=""></button>
+      <a class="cart-link icon-button" href="cart.html" aria-label="Shopping cart"><img class="icon" src="images/cart.svg" alt=""><span id="cart-count" hidden></span></a>
+      <button class="icon-button" data-demo="Account is a demo feature." aria-label="Account"><img class="icon" src="images/account.svg" alt=""></button>
+    </div>
+  </div>
+</header>
+<main class="container inner-page cart-page">
+  <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Cart</span></div>
+  <h1>YOUR CART</h1>
+  <div class="cart-layout">
+    <section class="cart-items" id="cart-items" aria-label="Cart items"></section>
+    <aside class="order-summary">
+      <h2>Order Summary</h2>
+      <div class="summary-row"><span>Subtotal</span><strong id="subtotal">$0</strong></div>
+      <div class="summary-row"><span>Discount (-20%)</span><strong id="discount" class="red">-$0</strong></div>
+      <div class="summary-row"><span>Delivery Fee</span><strong id="delivery-fee">$0</strong></div>
+      <div class="summary-row total"><span>Total</span><strong id="total">$0</strong></div>
+      <form id="coupon-form"><label class="coupon-field"><span aria-hidden="true">♧</span><input id="coupon" placeholder="Add promo code" aria-label="Promo code"></label><button class="black-button" type="submit">Apply</button></form>
+      <button class="black-button full-width checkout" id="checkout">Go to Checkout →</button>
+    </aside>
+  </div>
+</main>
+<footer>
+  <section class="newsletter container">
+    <h2>STAY UP TO DATE ABOUT OUR LATEST OFFERS</h2>
+    <form id="newsletter-form">
+      <label class="email-field"><span aria-hidden="true">✉</span><input type="email" required placeholder="Enter your email address" aria-label="Email address"></label>
+      <button type="submit">Subscribe to Newsletter</button>
+    </form>
+  </section>
+  <div class="footer-background">
+    <div class="container">
+      <div class="footer-columns">
+        <div class="footer-about">
+          <a class="logo" href="index.html">SHOP.CO</a>
+          <p>We have clothes that suit your style and which you're proud to wear. From women to men.</p>
+          <div class="socials">
+            <button aria-label="Twitter" data-demo="Social links are not connected.">𝕏</button>
+            <button aria-label="Facebook" data-demo="Social links are not connected.">f</button>
+            <button aria-label="Instagram" data-demo="Social links are not connected.">◎</button>
+            <button aria-label="GitHub" data-demo="Social links are not connected.">◉</button>
+          </div>
+        </div>
+        <div class="footer-group"><h4>COMPANY</h4><button data-demo="About page is not included in this demo.">About</button><button data-demo="Features page is not included in this demo.">Features</button><button data-demo="Works page is not included in this demo.">Works</button><button data-demo="Career page is not included in this demo.">Career</button></div>
+<div class="footer-group"><h4>HELP</h4><button data-demo="Customer Support page is not included in this demo.">Customer Support</button><button data-demo="Delivery Details page is not included in this demo.">Delivery Details</button><button data-demo="Terms &amp; Conditions page is not included in this demo.">Terms &amp; Conditions</button><button data-demo="Privacy Policy page is not included in this demo.">Privacy Policy</button></div>
+<div class="footer-group"><h4>FAQ</h4><button data-demo="Account page is not included in this demo.">Account</button><button data-demo="Manage Deliveries page is not included in this demo.">Manage Deliveries</button><button data-demo="Orders page is not included in this demo.">Orders</button><button data-demo="Payments page is not included in this demo.">Payments</button></div>
+<div class="footer-group"><h4>RESOURCES</h4><button data-demo="Free eBooks page is not included in this demo.">Free eBooks</button><button data-demo="Development Tutorial page is not included in this demo.">Development Tutorial</button><button data-demo="How to - Blog page is not included in this demo.">How to - Blog</button><button data-demo="Youtube Playlist page is not included in this demo.">Youtube Playlist</button></div>
+      </div>
+      <div class="footer-bottom">
+        <p>Shop.co © 2000–2023, All Rights Reserved</p>
+        <div class="payments"><img class="icon" src="images/visa.svg" alt="visa"><img class="icon" src="images/mastercard.svg" alt="mastercard"><img class="icon" src="images/paypal.svg" alt="paypal"><img class="icon" src="images/apple-pay.svg" alt="apple-pay"><img class="icon" src="images/google-pay.svg" alt="google-pay"></div>
+      </div>
+    </div>
+  </div>
+</footer>
+<div id="toast" role="status" hidden></div>
 </body>
 </html>

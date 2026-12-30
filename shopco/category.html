@@ -1,17 +1,181 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SHOP.CO | Category</title>
-<link rel="stylesheet" href="style.css">
-<script src="main.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOP.CO | Category</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="products.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="category.js" defer></script>
 </head>
-<body data-page="category">
-<header id="header"></header>
-<main id="main"></main>
-<footer id="footer"></footer>
-<div id="toast" role="status" aria-live="polite"></div>
-<dialog id="modal"></dialog>
+<body>
+<header>
+  <div class="promo" id="promo">
+    <p>Sign up and get 20% off to your first order. <button class="link-button" data-demo="Sign-up is a demo feature.">Sign Up Now</button></p>
+    <button id="close-promo" aria-label="Close promotion">×</button>
+  </div>
+  <div class="container navigation">
+    <button class="mobile-menu icon-button" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><img class="icon" src="images/menu.svg" alt=""></button>
+    <a class="logo" href="index.html">SHOP.CO</a>
+    <nav id="nav-links">
+      <a href="category.html">Shop⌄</a>
+      <a href="category.html?sale=1">On Sale</a>
+      <a href="index.html#new-arrivals">New Arrivals</a>
+      <a href="index.html#brands">Brands</a>
+    </nav>
+    <form class="search" id="search" action="category.html">
+      <button class="icon-button" type="submit" aria-label="Search"><img class="icon" src="images/search.svg" alt=""></button>
+      <input type="search" name="q" placeholder="Search for products..." aria-label="Search products">
+    </form>
+    <div class="nav-icons">
+      <button class="mobile-search icon-button" id="search-toggle" aria-label="Open search"><img class="icon" src="images/search.svg" alt=""></button>
+      <a class="cart-link icon-button" href="cart.html" aria-label="Shopping cart"><img class="icon" src="images/cart.svg" alt=""><span id="cart-count" hidden></span></a>
+      <button class="icon-button" data-demo="Account is a demo feature." aria-label="Account"><img class="icon" src="images/account.svg" alt=""></button>
+    </div>
+  </div>
+</header>
+<main class="container inner-page">
+  <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span id="crumb-title">Casual</span></div>
+  <div class="category-layout">
+    <aside class="filters" id="filters">
+      <div class="filter-heading"><h3>Filters</h3><button id="close-filter" aria-label="Close filters">×</button><span class="filter-symbol">☷</span></div>
+      <div class="filter-group filter-list"><button class="filter-choice" data-group="type" data-value="T-shirts">T-shirts<span>›</span></button><button class="filter-choice" data-group="type" data-value="Shorts">Shorts<span>›</span></button><button class="filter-choice" data-group="type" data-value="Shirts">Shirts<span>›</span></button><button class="filter-choice" data-group="type" data-value="Hoodie">Hoodie<span>›</span></button><button class="filter-choice" data-group="type" data-value="Jeans">Jeans<span>›</span></button></div>
+      <div class="filter-group">
+        <h3>Price</h3>
+        <label for="price-filter">Up to <strong id="price-value">$300</strong></label>
+        <input id="price-filter" type="range" min="50" max="300" value="300" step="10">
+        <div class="range-labels"><span>$50</span><span>$300</span></div>
+      </div>
+      <div class="filter-group"><h3>Colors</h3><div class="colors"><button class="swatch filter-choice" data-group="color" data-value="Green" style="--color:#00c12b" aria-label="Green" title="Green"></button><button class="swatch filter-choice" data-group="color" data-value="Red" style="--color:#f50606" aria-label="Red" title="Red"></button><button class="swatch filter-choice" data-group="color" data-value="Yellow" style="--color:#f5dd06" aria-label="Yellow" title="Yellow"></button><button class="swatch filter-choice" data-group="color" data-value="Orange" style="--color:#f57906" aria-label="Orange" title="Orange"></button><button class="swatch filter-choice" data-group="color" data-value="Cyan" style="--color:#06caf5" aria-label="Cyan" title="Cyan"></button><button class="swatch filter-choice" data-group="color" data-value="Blue" style="--color:#063af5" aria-label="Blue" title="Blue"></button><button class="swatch filter-choice" data-group="color" data-value="Purple" style="--color:#7d06f5" aria-label="Purple" title="Purple"></button><button class="swatch filter-choice" data-group="color" data-value="Pink" style="--color:#f506a4" aria-label="Pink" title="Pink"></button><button class="swatch filter-choice" data-group="color" data-value="White" style="--color:#ffffff" aria-label="White" title="White"></button><button class="swatch filter-choice" data-group="color" data-value="Black" style="--color:#000000" aria-label="Black" title="Black"></button></div></div>
+      <div class="filter-group"><h3>Size</h3><div class="chips"><button class="chip filter-choice" data-group="size" data-value="XX-Small">XX-Small</button><button class="chip filter-choice" data-group="size" data-value="X-Small">X-Small</button><button class="chip filter-choice" data-group="size" data-value="Small">Small</button><button class="chip filter-choice" data-group="size" data-value="Medium">Medium</button><button class="chip filter-choice" data-group="size" data-value="Large">Large</button><button class="chip filter-choice" data-group="size" data-value="X-Large">X-Large</button><button class="chip filter-choice" data-group="size" data-value="XX-Large">XX-Large</button><button class="chip filter-choice" data-group="size" data-value="3X-Large">3X-Large</button><button class="chip filter-choice" data-group="size" data-value="4X-Large">4X-Large</button></div></div>
+      <div class="filter-group filter-list"><h3>Dress Style</h3><button class="filter-choice" data-group="style" data-value="Casual">Casual<span>›</span></button><button class="filter-choice" data-group="style" data-value="Formal">Formal<span>›</span></button><button class="filter-choice" data-group="style" data-value="Party">Party<span>›</span></button><button class="filter-choice" data-group="style" data-value="Gym">Gym<span>›</span></button></div>
+      <button class="black-button full-width" id="apply-filter">Apply Filter</button>
+      <button class="clear-button" id="clear-filter">Clear Filters</button>
+    </aside>
+    <section class="catalog">
+      <div class="catalog-heading">
+        <h1 id="category-title">Casual</h1>
+        <span id="product-count" class="muted">Showing products</span>
+        <label class="sort-label">Sort by: <select id="sort-products" aria-label="Sort products"><option value="popular">Most Popular</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="name">Name: A–Z</option></select></label>
+        <button id="open-filter" aria-label="Open filters">☷</button>
+      </div>
+      <div class="category-grid" id="category-grid"><a class="product-card" href="product.html?id=10" data-id="10" data-price="145" data-type="T-shirts" data-color="White" data-style="Party" data-sale="false">
+  <img class="product-photo" src="images/gradient-shirt.png" alt="Gradient Graphic T-shirt" loading="lazy">
+  <h3>Gradient Graphic T-shirt</h3>
+  <div class="rating"><span class="stars" style="--rating:70%" aria-label="3.5 out of 5">★★★★★</span><span>3.5/<span class="muted">5</span></span></div>
+  <div class="price"><strong>$145</strong></div>
+</a>
+<a class="product-card" href="product.html?id=11" data-id="11" data-price="180" data-type="T-shirts" data-color="Pink" data-style="Formal" data-sale="false">
+  <img class="product-photo" src="images/polo-tipping.png" alt="Polo with Tipping Details" loading="lazy">
+  <h3>Polo with Tipping Details</h3>
+  <div class="rating"><span class="stars" style="--rating:90%" aria-label="4.5 out of 5">★★★★★</span><span>4.5/<span class="muted">5</span></span></div>
+  <div class="price"><strong>$180</strong></div>
+</a>
+<a class="product-card" href="product.html?id=12" data-id="12" data-price="120" data-type="T-shirts" data-color="Black" data-style="Casual" data-sale="true">
+  <img class="product-photo" src="images/black-striped.png" alt="Black Striped T-shirt" loading="lazy">
+  <h3>Black Striped T-shirt</h3>
+  <div class="rating"><span class="stars" style="--rating:100%" aria-label="5 out of 5">★★★★★</span><span>5/<span class="muted">5</span></span></div>
+  <div class="price"><strong>$120</strong><del>$150</del><span class="discount">-20%</span></div>
+</a>
+<a class="product-card" href="product.html?id=2" data-id="2" data-price="240" data-type="Jeans" data-color="Blue" data-style="Casual" data-sale="true">
+  <img class="product-photo" src="images/skinny-jeans.png" alt="Skinny Fit Jeans" loading="lazy">
+  <h3>Skinny Fit Jeans</h3>
+  <div class="rating"><span class="stars" style="--rating:70%" aria-label="3.5 out of 5">★★★★★</span><span>3.5/<span class="muted">5</span></span></div>
+  <div class="price"><strong>$240</strong><del>$260</del><span class="discount">-8%</span></div>
+</a>
+<a class="product-card" href="product.html?id=3" data-id="3" data-price="180" data-type="Shirts" data-color="Red" data-style="Casual" data-sale="false">
+  <img class="product-photo" src="images/checkered-shirt.png" alt="Checkered Shirt" loading="lazy">
+  <h3>Checkered Shirt</h3>
+  <div class="rating"><span class="stars" style="--rating:90%" aria-label="4.5 out of 5">★★★★★</span><span>4.5/<span class="muted">5</span></span></div>
+  <div class="price"><strong>$180</strong></div>
+</a>
+<a class="product-card" href="product.html?id=4" data-id="4" data-price="130" data-type="T-shirts" data-color="Orange" data-style="Casual" data-sale="true">
+  <img class="product-photo" src="images/sleeve-shirt.png" alt="Sleeve Striped T-shirt" loading="lazy">
+  <h3>Sleeve Striped T-shirt</h3>
+  <div class="rating"><span class="stars" style="--rating:90%" aria-label="4.5 out of 5">★★★★★</span><span>4.5/<span class="muted">5</span></span></div>
+  <div class="price"><strong>$130</strong><del>$160</del><span class="discount">-19%</span></div>
+</a>
+<a class="product-card" href="product.html?id=5" data-id="5" data-price="212" data-type="Shirts" data-color="Green" data-style="Formal" data-sale="true">
+  <img class="product-photo" src="images/vertical-shirt.png" alt="Vertical Striped Shirt" loading="lazy">
+  <h3>Vertical Striped Shirt</h3>
+  <div class="rating"><span class="stars" style="--rating:100%" aria-label="5 out of 5">★★★★★</span><span>5/<span class="muted">5</span></span></div>
+  <div class="price"><strong>$212</strong><del>$232</del><span class="discount">-9%</span></div>
+</a>
+<a class="product-card" href="product.html?id=6" data-id="6" data-price="145" data-type="T-shirts" data-color="Orange" data-style="Casual" data-sale="false">
+  <img class="product-photo" src="images/courage-shirt.png" alt="Courage Graphic T-shirt" loading="lazy">
+  <h3>Courage Graphic T-shirt</h3>
+  <div class="rating"><span class="stars" style="--rating:80%" aria-label="4 out of 5">★★★★★</span><span>4/<span class="muted">5</span></span></div>
+  <div class="price"><strong>$145</strong></div>
+</a>
+<a class="product-card" href="product.html?id=7" data-id="7" data-price="80" data-type="Shorts" data-color="Blue" data-style="Gym" data-sale="false">
+  <img class="product-photo" src="images/bermuda-shorts.png" alt="Loose Fit Bermuda Shorts" loading="lazy">
+  <h3>Loose Fit Bermuda Shorts</h3>
+  <div class="rating"><span class="stars" style="--rating:60%" aria-label="3 out of 5">★★★★★</span><span>3/<span class="muted">5</span></span></div>
+  <div class="price"><strong>$80</strong></div>
+</a>
+<a class="product-card" href="product.html?id=1" data-id="1" data-price="120" data-type="T-shirts" data-color="Black" data-style="Casual" data-sale="false">
+  <img class="product-photo" src="images/tape-shirt.png" alt="T-shirt with Tape Details" loading="lazy">
+  <h3>T-shirt with Tape Details</h3>
+  <div class="rating"><span class="stars" style="--rating:90%" aria-label="4.5 out of 5">★★★★★</span><span>4.5/<span class="muted">5</span></span></div>
+  <div class="price"><strong>$120</strong></div>
+</a>
+<a class="product-card" href="product.html?id=8" data-id="8" data-price="210" data-type="Jeans" data-color="Black" data-style="Casual" data-sale="false">
+  <img class="product-photo" src="images/faded-jeans.png" alt="Faded Skinny Jeans" loading="lazy">
+  <h3>Faded Skinny Jeans</h3>
+  <div class="rating"><span class="stars" style="--rating:90%" aria-label="4.5 out of 5">★★★★★</span><span>4.5/<span class="muted">5</span></span></div>
+  <div class="price"><strong>$210</strong></div>
+</a>
+<a class="product-card" href="product.html?id=9" data-id="9" data-price="260" data-type="T-shirts" data-color="Green" data-style="Casual" data-sale="true">
+  <img class="product-photo" src="images/one-life.png" alt="One Life Graphic T-shirt" loading="lazy">
+  <h3>One Life Graphic T-shirt</h3>
+  <div class="rating"><span class="stars" style="--rating:90%" aria-label="4.5 out of 5">★★★★★</span><span>4.5/<span class="muted">5</span></span></div>
+  <div class="price"><strong>$260</strong><del>$300</del><span class="discount">-13%</span></div>
+</a>
+<a class="product-card" href="product.html?id=13" data-id="13" data-price="212" data-type="T-shirts" data-color="Blue" data-style="Formal" data-sale="true">
+  <img class="product-photo" src="images/polo-contrast.png" alt="Polo with Contrast Trims" loading="lazy">
+  <h3>Polo with Contrast Trims</h3>
+  <div class="rating"><span class="stars" style="--rating:80%" aria-label="4 out of 5">★★★★★</span><span>4/<span class="muted">5</span></span></div>
+  <div class="price"><strong>$212</strong><del>$242</del><span class="discount">-12%</span></div>
+</a></div>
+      <p id="no-products" class="empty-message" hidden>No products match your filters.</p>
+      <div class="pagination"><button id="previous-page">← Previous</button><div id="page-numbers"></div><button id="next-page">Next →</button></div>
+    </section>
+  </div>
+</main>
+<footer>
+  <section class="newsletter container">
+    <h2>STAY UP TO DATE ABOUT OUR LATEST OFFERS</h2>
+    <form id="newsletter-form">
+      <label class="email-field"><span aria-hidden="true">✉</span><input type="email" required placeholder="Enter your email address" aria-label="Email address"></label>
+      <button type="submit">Subscribe to Newsletter</button>
+    </form>
+  </section>
+  <div class="footer-background">
+    <div class="container">
+      <div class="footer-columns">
+        <div class="footer-about">
+          <a class="logo" href="index.html">SHOP.CO</a>
+          <p>We have clothes that suit your style and which you're proud to wear. From women to men.</p>
+          <div class="socials">
+            <button aria-label="Twitter" data-demo="Social links are not connected.">𝕏</button>
+            <button aria-label="Facebook" data-demo="Social links are not connected.">f</button>
+            <button aria-label="Instagram" data-demo="Social links are not connected.">◎</button>
+            <button aria-label="GitHub" data-demo="Social links are not connected.">◉</button>
+          </div>
+        </div>
+        <div class="footer-group"><h4>COMPANY</h4><button data-demo="About page is not included in this demo.">About</button><button data-demo="Features page is not included in this demo.">Features</button><button data-demo="Works page is not included in this demo.">Works</button><button data-demo="Career page is not included in this demo.">Career</button></div>
+<div class="footer-group"><h4>HELP</h4><button data-demo="Customer Support page is not included in this demo.">Customer Support</button><button data-demo="Delivery Details page is not included in this demo.">Delivery Details</button><button data-demo="Terms &amp; Conditions page is not included in this demo.">Terms &amp; Conditions</button><button data-demo="Privacy Policy page is not included in this demo.">Privacy Policy</button></div>
+<div class="footer-group"><h4>FAQ</h4><button data-demo="Account page is not included in this demo.">Account</button><button data-demo="Manage Deliveries page is not included in this demo.">Manage Deliveries</button><button data-demo="Orders page is not included in this demo.">Orders</button><button data-demo="Payments page is not included in this demo.">Payments</button></div>
+<div class="footer-group"><h4>RESOURCES</h4><button data-demo="Free eBooks page is not included in this demo.">Free eBooks</button><button data-demo="Development Tutorial page is not included in this demo.">Development Tutorial</button><button data-demo="How to - Blog page is not included in this demo.">How to - Blog</button><button data-demo="Youtube Playlist page is not included in this demo.">Youtube Playlist</button></div>
+      </div>
+      <div class="footer-bottom">
+        <p>Shop.co © 2000–2023, All Rights Reserved</p>
+        <div class="payments"><img class="icon" src="images/visa.svg" alt="visa"><img class="icon" src="images/mastercard.svg" alt="mastercard"><img class="icon" src="images/paypal.svg" alt="paypal"><img class="icon" src="images/apple-pay.svg" alt="apple-pay"><img class="icon" src="images/google-pay.svg" alt="google-pay"></div>
+      </div>
+    </div>
+  </div>
+</footer>
+<div id="toast" role="status" hidden></div>
 </body>
 </html>

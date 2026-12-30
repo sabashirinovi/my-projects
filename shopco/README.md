@@ -1,19 +1,41 @@
-# SHOP.CO — Figma to Code
+# SHOP.CO — სასწავლო Frontend პროექტი
 
-HTML, CSS and Vanilla JavaScript project, adapted from the supplied Figma design.
+Figma-ს სქრინშოტების მიხედვით აწყობილი ოთხგვერდიანი Demo. გამოყენებულია მარტივი HTML, CSS და Vanilla JavaScript. არ სჭირდება React, Node.js, npm ან სხვა ბიბლიოთეკა.
 
-## Run in VS Code
-1. Extract the ZIP.
-2. Open the shopco folder in VS Code.
-3. Use Live Server on index.html (recommended so localStorage is shared between pages).
+## გაშვება
 
-## Files
-- index.html — homepage
-- category.html — catalog, sorting, searching and filtering
-- product.html — product details, gallery, quantity, color and size selection
-- cart.html — sample cart, quantity controls, deletion and totals
-- style.css — shared desktop and responsive styles
-- main.js — product data, page rendering and JavaScript interactions
-- assets/ — downloaded images and SVGs from the provided design, plus substitute local fonts
+1. გახსენი ZIP და ამოარქივე ყველა ფაილი ერთად.
+2. VS Code-ში გახსენი `shopco-study` საქაღალდე.
+3. `index.html` დააჭირე მარჯვენა ღილაკით და აირჩიე **Open with Live Server** (თუ გაფართოება დაყენებული გაქვს). ალტერნატივაა პირდაპირ ბრაუზერში გახსნა, თუმცა localStorage-ის გამო Live Server რეკომენდებულია.
+4. საიტის გვერდებზე გადადი მენიუდან ან პროდუქტის ბარათებზე დაჭერით.
 
-The starter cart contains the three sample items shown in the design. SHOP20 is a demo promo code. The project is frontend-only: checkout, accounts, subscription and reviews do not connect to a server. Product inventory and filter combinations are demo data. The original Figma fonts (Integral CF and Satoshi) were not included in the exported assets, so local Montserrat and Manrope are used instead. Exact browser rendering could not be verified in the execution environment; JavaScript syntax, asset files and isolated calculations were checked.
+## სტრუქტურა
+
+- `index.html` — მთავარი გვერდი;
+- `category.html` — კატეგორია და ფილტრები;
+- `product.html` — პროდუქტის დეტალები;
+- `cart.html` — კალათა;
+- `style.css` — ყველა გვერდის დიზაინი და Media Queries;
+- `products.js` — პროდუქტების მასივი (ფასები, ზომები, სახელები);
+- `script.js` — ყველა გვერდის საერთო JavaScript;
+- `home.js` — შეფასებების სლაიდერი;
+- `category.js` — ფილტრი, ძებნა, დალაგება და პაგინაცია;
+- `product.js` — ფოტოები, ზომა, ფერი, რაოდენობა და კალათაში დამატება;
+- `cart.js` — კალათის ფუნქციები და ჯამის გამოთვლა;
+- `images/` — ფოტოები, შრიფტები და იკონები.
+
+## რის სწავლა შეგიძლია
+
+- HTML: header, nav, main, section, article, footer, ფორმები, ბმულები.
+- CSS: Flexbox, Grid, gap, position, border-radius, Media Queries.
+- JavaScript: const, let, ფუნქციები, if/else, for, forEach, find, filter, sort, addEventListener, classList, DOM.
+- დამატებითი თემა: localStorage — კალათა ინახება გვერდის გადატვირთვის შემდეგ. URLSearchParams პროდუქტის id-სა და ფილტრის პარამეტრებს კითხულობს.
+
+## Demo და შეზღუდვები
+
+- Figma-ს თავდაპირველი სქრინშოტივით კალათაში თავიდან სამი დემო ნივთია. ფასდაკლება 20%, მიწოდება $15.
+- View All ხსნის სრულ კატალოგს; კატალოგში 13 დემო პროდუქტია.
+- `SHOP20` დემო კოდია — 20% ფასდაკლება უკვე ჩართულია. რეალური გადახდა, რეგისტრაცია, მომხმარებლის ანგარიში, ელფოსტის გამოწერა და backend არ არის დაკავშირებული.
+- შეფასების დამატება მიმდინარე გვერდზე მუშაობს; მონაცემები სერვერზე არ იგზავნება.
+- პროექტი ეფუძნება მომხმარებლის გამოგზავნილ Figma-ს სქრინშოტებს. ფოტოები, შრიფტები და ბრენდის იკონები აღებულია მომხმარებლის უკვე არსებული SHOP.CO GitHub პროექტიდან. არსებული რეპოზიტორია არ შეცვლილა.
+- Figma ფაილში უშუალო ზომები წვდომის ლიმიტის გამო ვერ შემოწმდა. დიზაინი სქრინშოტების მიხედვით არის მიახლოებული.

@@ -1,17 +1,171 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SHOP.CO | Product</title>
-<link rel="stylesheet" href="style.css">
-<script src="main.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOP.CO | Product Details</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="products.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="product.js" defer></script>
 </head>
-<body data-page="product">
-<header id="header"></header>
-<main id="main"></main>
-<footer id="footer"></footer>
-<div id="toast" role="status" aria-live="polite"></div>
-<dialog id="modal"></dialog>
+<body>
+<header>
+  <div class="promo" id="promo">
+    <p>Sign up and get 20% off to your first order. <button class="link-button" data-demo="Sign-up is a demo feature.">Sign Up Now</button></p>
+    <button id="close-promo" aria-label="Close promotion">×</button>
+  </div>
+  <div class="container navigation">
+    <button class="mobile-menu icon-button" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><img class="icon" src="images/menu.svg" alt=""></button>
+    <a class="logo" href="index.html">SHOP.CO</a>
+    <nav id="nav-links">
+      <a href="category.html">Shop⌄</a>
+      <a href="category.html?sale=1">On Sale</a>
+      <a href="index.html#new-arrivals">New Arrivals</a>
+      <a href="index.html#brands">Brands</a>
+    </nav>
+    <form class="search" id="search" action="category.html">
+      <button class="icon-button" type="submit" aria-label="Search"><img class="icon" src="images/search.svg" alt=""></button>
+      <input type="search" name="q" placeholder="Search for products..." aria-label="Search products">
+    </form>
+    <div class="nav-icons">
+      <button class="mobile-search icon-button" id="search-toggle" aria-label="Open search"><img class="icon" src="images/search.svg" alt=""></button>
+      <a class="cart-link icon-button" href="cart.html" aria-label="Shopping cart"><img class="icon" src="images/cart.svg" alt=""><span id="cart-count" hidden></span></a>
+      <button class="icon-button" data-demo="Account is a demo feature." aria-label="Account"><img class="icon" src="images/account.svg" alt=""></button>
+    </div>
+  </div>
+</header>
+<main class="container inner-page">
+  <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><a href="category.html">Shop</a><span>›</span><span id="product-crumb">T-shirts</span></div>
+  <section class="product-layout" id="product-detail">
+    <div class="gallery">
+      <div class="thumbnails" id="thumbnails">
+        <button class="selected"><img src="images/one-life.png" alt="Front"></button>
+        <button><img src="images/one-life-back.png" alt="Back"></button>
+        <button><img src="images/one-life-model.png" alt="Model"></button>
+      </div>
+      <div class="large-photo"><img id="main-product-image" src="images/one-life.png" alt="One Life Graphic T-shirt"></div>
+    </div>
+    <div class="product-info">
+      <h1 id="product-name">ONE LIFE GRAPHIC T-SHIRT</h1>
+      <div id="product-rating"><div class="rating"><span class="stars" style="--rating:90%" aria-label="4.5 out of 5">★★★★★</span><span>4.5/<span class="muted">5</span></span></div></div>
+      <div id="product-price"><div class="price"><strong>$260</strong><del>$300</del><span class="discount">-13%</span></div></div>
+      <p class="muted description">This graphic t-shirt is perfect for any occasion. Crafted from a soft and breathable fabric, it offers comfort and style.</p>
+      <div class="info-group"><p>Select Colors</p><div class="colors" id="product-colors"><button class="swatch selected" style="--color:#4f4631" data-color="Olive" aria-label="Olive"></button><button class="swatch" style="--color:#314f4a" data-color="Green" aria-label="Green"></button><button class="swatch" style="--color:#31344f" data-color="Navy" aria-label="Navy"></button></div></div>
+      <div class="info-group"><p>Choose Size</p><div class="chips" id="product-sizes"><button class="chip " data-size="Small">Small</button><button class="chip " data-size="Medium">Medium</button><button class="chip selected" data-size="Large">Large</button><button class="chip " data-size="X-Large">X-Large</button></div></div>
+      <div class="purchase">
+        <div class="quantity"><button id="minus-quantity" aria-label="Decrease quantity">−</button><span id="quantity">1</span><button id="plus-quantity" aria-label="Increase quantity">+</button></div>
+        <button class="black-button" id="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+  <div class="tabs"><button class="tab" data-panel="details">Product Details</button><button class="tab active" data-panel="reviews">Rating &amp; Reviews</button><button class="tab" data-panel="faq">FAQs</button></div>
+  <section class="tab-panel" id="details" hidden><h3>Product Details</h3><p>Comfortable everyday clothing with a classic fit. Follow the care label for washing instructions.</p></section>
+  <section class="tab-panel" id="faq" hidden><h3>FAQs</h3><details><summary>How do I choose a size?</summary><p>Choose a size from the available options before adding the product to your cart.</p></details><details><summary>Can I place a real order?</summary><p>This site is a frontend learning project and does not process orders.</p></details></section>
+  <section class="tab-panel" id="reviews">
+    <div class="reviews-heading"><h3>All Reviews <span class="muted" id="review-count">(8)</span></h3><div><select id="review-sort" aria-label="Sort reviews"><option value="latest">Latest</option><option value="highest">Highest Rated</option></select><button class="black-button" id="write-review">Write a Review</button></div></div>
+    <form class="review-form" id="review-form" hidden><label>Name <input id="review-name" required placeholder="Your name"></label><label>Rating <select id="new-rating"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select></label><label>Review <textarea id="review-text" required placeholder="Write your experience"></textarea></label><button type="submit" class="black-button">Submit Review</button></form>
+    <div class="reviews-grid" id="reviews-grid"><article class="review" data-rating="4.5">
+ <span class="stars" style="--rating:90%" aria-label="4.5 out of 5">★★★★★</span>
+ <h3>Samantha D. <span class="verified">✓</span></h3>
+ <p>“I absolutely love this t-shirt! The design is unique and the fabric feels so comfortable. It's become my favorite go-to shirt.”</p>
+ <small>Posted on August 14, 2023</small>
+</article><article class="review" data-rating="4">
+ <span class="stars" style="--rating:80%" aria-label="4 out of 5">★★★★★</span>
+ <h3>Alex M. <span class="verified">✓</span></h3>
+ <p>“The t-shirt exceeded my expectations! The colors are vibrant and the print quality is top-notch.”</p>
+ <small>Posted on August 15, 2023</small>
+</article><article class="review" data-rating="3.5">
+ <span class="stars" style="--rating:70%" aria-label="3.5 out of 5">★★★★★</span>
+ <h3>Ethan R. <span class="verified">✓</span></h3>
+ <p>“The minimalist yet stylish pattern caught my eye, and the fit is perfect. Highly recommended!”</p>
+ <small>Posted on August 16, 2023</small>
+</article><article class="review" data-rating="4">
+ <span class="stars" style="--rating:80%" aria-label="4 out of 5">★★★★★</span>
+ <h3>Olivia P. <span class="verified">✓</span></h3>
+ <p>“As someone who values simplicity and functionality, I love the design and the way this shirt feels.”</p>
+ <small>Posted on August 17, 2023</small>
+</article><article class="review" data-rating="4">
+ <span class="stars" style="--rating:80%" aria-label="4 out of 5">★★★★★</span>
+ <h3>Liam K. <span class="verified">✓</span></h3>
+ <p>“The fabric is soft, and the design speaks volumes about the designer's skill. A fusion of comfort and creativity.”</p>
+ <small>Posted on August 18, 2023</small>
+</article><article class="review" data-rating="4.5">
+ <span class="stars" style="--rating:90%" aria-label="4.5 out of 5">★★★★★</span>
+ <h3>Ava H. <span class="verified">✓</span></h3>
+ <p>“The thoughtful layout of the design makes this shirt a conversation starter.”</p>
+ <small>Posted on August 19, 2023</small>
+</article><article class="review" data-rating="5" hidden>
+ <span class="stars" style="--rating:100%" aria-label="5 out of 5">★★★★★</span>
+ <h3>Noah B. <span class="verified">✓</span></h3>
+ <p>“The quality and fit were exactly what I was looking for.”</p>
+ <small>Posted on August 20, 2023</small>
+</article><article class="review" data-rating="4.5" hidden>
+ <span class="stars" style="--rating:90%" aria-label="4.5 out of 5">★★★★★</span>
+ <h3>Emma W. <span class="verified">✓</span></h3>
+ <p>“Comfortable, easy to wear and a great addition to my wardrobe.”</p>
+ <small>Posted on August 21, 2023</small>
+</article></div>
+    <button class="outline-button load-reviews" id="load-reviews">Load More Reviews</button>
+  </section>
+  <section class="product-section related"><h2>YOU MIGHT ALSO LIKE</h2><div class="product-grid horizontal-grid"><a class="product-card" href="product.html?id=13" data-id="13" data-price="212" data-type="T-shirts" data-color="Blue" data-style="Formal" data-sale="true">
+  <img class="product-photo" src="images/polo-contrast.png" alt="Polo with Contrast Trims" loading="lazy">
+  <h3>Polo with Contrast Trims</h3>
+  <div class="rating"><span class="stars" style="--rating:80%" aria-label="4 out of 5">★★★★★</span><span>4/<span class="muted">5</span></span></div>
+  <div class="price"><strong>$212</strong><del>$242</del><span class="discount">-12%</span></div>
+</a>
+<a class="product-card" href="product.html?id=10" data-id="10" data-price="145" data-type="T-shirts" data-color="White" data-style="Party" data-sale="false">
+  <img class="product-photo" src="images/gradient-shirt.png" alt="Gradient Graphic T-shirt" loading="lazy">
+  <h3>Gradient Graphic T-shirt</h3>
+  <div class="rating"><span class="stars" style="--rating:70%" aria-label="3.5 out of 5">★★★★★</span><span>3.5/<span class="muted">5</span></span></div>
+  <div class="price"><strong>$145</strong></div>
+</a>
+<a class="product-card" href="product.html?id=11" data-id="11" data-price="180" data-type="T-shirts" data-color="Pink" data-style="Formal" data-sale="false">
+  <img class="product-photo" src="images/polo-tipping.png" alt="Polo with Tipping Details" loading="lazy">
+  <h3>Polo with Tipping Details</h3>
+  <div class="rating"><span class="stars" style="--rating:90%" aria-label="4.5 out of 5">★★★★★</span><span>4.5/<span class="muted">5</span></span></div>
+  <div class="price"><strong>$180</strong></div>
+</a>
+<a class="product-card" href="product.html?id=12" data-id="12" data-price="120" data-type="T-shirts" data-color="Black" data-style="Casual" data-sale="true">
+  <img class="product-photo" src="images/black-striped.png" alt="Black Striped T-shirt" loading="lazy">
+  <h3>Black Striped T-shirt</h3>
+  <div class="rating"><span class="stars" style="--rating:100%" aria-label="5 out of 5">★★★★★</span><span>5/<span class="muted">5</span></span></div>
+  <div class="price"><strong>$120</strong><del>$150</del><span class="discount">-20%</span></div>
+</a></div></section>
+</main>
+<footer>
+  <section class="newsletter container">
+    <h2>STAY UP TO DATE ABOUT OUR LATEST OFFERS</h2>
+    <form id="newsletter-form">
+      <label class="email-field"><span aria-hidden="true">✉</span><input type="email" required placeholder="Enter your email address" aria-label="Email address"></label>
+      <button type="submit">Subscribe to Newsletter</button>
+    </form>
+  </section>
+  <div class="footer-background">
+    <div class="container">
+      <div class="footer-columns">
+        <div class="footer-about">
+          <a class="logo" href="index.html">SHOP.CO</a>
+          <p>We have clothes that suit your style and which you're proud to wear. From women to men.</p>
+          <div class="socials">
+            <button aria-label="Twitter" data-demo="Social links are not connected.">𝕏</button>
+            <button aria-label="Facebook" data-demo="Social links are not connected.">f</button>
+            <button aria-label="Instagram" data-demo="Social links are not connected.">◎</button>
+            <button aria-label="GitHub" data-demo="Social links are not connected.">◉</button>
+          </div>
+        </div>
+        <div class="footer-group"><h4>COMPANY</h4><button data-demo="About page is not included in this demo.">About</button><button data-demo="Features page is not included in this demo.">Features</button><button data-demo="Works page is not included in this demo.">Works</button><button data-demo="Career page is not included in this demo.">Career</button></div>
+<div class="footer-group"><h4>HELP</h4><button data-demo="Customer Support page is not included in this demo.">Customer Support</button><button data-demo="Delivery Details page is not included in this demo.">Delivery Details</button><button data-demo="Terms &amp; Conditions page is not included in this demo.">Terms &amp; Conditions</button><button data-demo="Privacy Policy page is not included in this demo.">Privacy Policy</button></div>
+<div class="footer-group"><h4>FAQ</h4><button data-demo="Account page is not included in this demo.">Account</button><button data-demo="Manage Deliveries page is not included in this demo.">Manage Deliveries</button><button data-demo="Orders page is not included in this demo.">Orders</button><button data-demo="Payments page is not included in this demo.">Payments</button></div>
+<div class="footer-group"><h4>RESOURCES</h4><button data-demo="Free eBooks page is not included in this demo.">Free eBooks</button><button data-demo="Development Tutorial page is not included in this demo.">Development Tutorial</button><button data-demo="How to - Blog page is not included in this demo.">How to - Blog</button><button data-demo="Youtube Playlist page is not included in this demo.">Youtube Playlist</button></div>
+      </div>
+      <div class="footer-bottom">
+        <p>Shop.co © 2000–2023, All Rights Reserved</p>
+        <div class="payments"><img class="icon" src="images/visa.svg" alt="visa"><img class="icon" src="images/mastercard.svg" alt="mastercard"><img class="icon" src="images/paypal.svg" alt="paypal"><img class="icon" src="images/apple-pay.svg" alt="apple-pay"><img class="icon" src="images/google-pay.svg" alt="google-pay"></div>
+      </div>
+    </div>
+  </div>
+</footer>
+<div id="toast" role="status" hidden></div>
 </body>
 </html>
